@@ -1,0 +1,23 @@
+{
+  "name": "atm10-quests",
+  "version": "0.0.1",
+  "description": "ATM10 quests site theme",
+  "homepage": "https://github.com/mh35/atm10-quests-theme#readme",
+  "bugs": {
+    "url": "https://github.com/mh35/atm10-quests-theme/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mh35/atm10-quests-theme.git"
+  },
+  "license": "GPL-2.0-or-later",
+  "author": "MH35",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "build": "sass style.scss style.css"
+  },
+  "dependencies": {
+    "sass": "^1.94.2"
+  }
+}
